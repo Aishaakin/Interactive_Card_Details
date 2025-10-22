@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.logo img {
+    width: 40px;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: hsl(278, 94%, 30%);
+}
+header .chip {
+    width: 60px;
+}
+.container {
+    position: relative;
+    background-color: hsl(0, 100%, 100%);
+    padding: 25px;
+    border-radius: 25px;
+    max-width: 380px;
+    width: 100%;
+    height: 200px;
+    background-image: url(./images/bg-card-front.png);
+    color: hsl(0, 100%, 100%);
+}
+.name-details {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+.name-number {
+    margin-top: 20px;
+}
